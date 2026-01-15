@@ -9,3 +9,4 @@ CREATE TABLE  IF NOT EXISTS quiz_question (
     option_d VARCHAR(100),
     correct_option CHAR(1)
 );
+
